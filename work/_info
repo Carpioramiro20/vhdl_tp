@@ -1,0 +1,302 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/joako/Documents/IngMecatronica/5toAno/1erCuatrimestre/Tecnologia/FPGA/PF_FPGA
+T_opt
+!s110 1781831467
+V76LzDXj]_TTk297eI^fRo2
+04 19 10 work tb_sistema_displays simulacion 1
+=1-0045e215442f-6a34972a-1d4-2090
+o-quiet -auto_acc_if_foreign -work work
+tCvgOpt 0
+n@_opt
+OL;O;10.7c;67
+Econtrolador_receptor
+Z1 w1781814799
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+R0
+Z5 8controlador_receptor.vhd
+Z6 Fcontrolador_receptor.vhd
+l0
+L5
+VidB@c1K]Fkd110G7DmXlZ1
+!s100 Mh@DWoJfcZ<4c;h:KHo]H0
+Z7 OL;C;10.7c;67
+33
+Z8 !s110 1781831452
+!i10b 1
+Z9 !s108 1781831452.000000
+Z10 !s90 -reportprogress|300|-2008|-work|work|controlador_receptor.vhd|
+Z11 !s107 controlador_receptor.vhd|
+!i113 0
+Z12 o-2008 -work work
+Z13 tExplicit 1 CvgOpt 0
+Artl
+R2
+R3
+R4
+DEx4 work 20 controlador_receptor 0 22 idB@c1K]Fkd110G7DmXlZ1
+l39
+L18
+VSbSCVhU_oHjFUh?`F20Xj2
+!s100 MfUiggS>W5^UiMP[9]gZT3
+R7
+33
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 0
+R12
+R13
+Edecodificador_segmentos
+Z14 w1781814840
+R3
+R4
+R0
+Z15 8decodificador_segmentos.vhd
+Z16 Fdecodificador_segmentos.vhd
+l0
+L5
+VWWY@[;?3he[N58`iTn>>D3
+!s100 a0`25QnTFLB8T[@Pjc^_83
+R7
+33
+R8
+!i10b 1
+R9
+Z17 !s90 -reportprogress|300|-2008|-work|work|decodificador_segmentos.vhd|
+Z18 !s107 decodificador_segmentos.vhd|
+!i113 0
+R12
+R13
+Artl
+R3
+R4
+DEx4 work 23 decodificador_segmentos 0 22 WWY@[;?3he[N58`iTn>>D3
+l14
+L13
+V?VYES];JLXEa@am?=5]lh1
+!s100 Id9I`iD1>lz@65gU@GfNh1
+R7
+33
+R8
+!i10b 1
+R9
+R17
+R18
+!i113 0
+R12
+R13
+Edivisor_frecuencia
+Z19 w1781816675
+R2
+R3
+R4
+R0
+Z20 8divisor_frecuencia.vhd
+Z21 Fdivisor_frecuencia.vhd
+l0
+L5
+V^9z591K6mEH^86eXcDJ4C1
+!s100 R2>Bah4;E^>mSnfVU2W8h1
+R7
+33
+Z22 !s110 1781831451
+!i10b 1
+Z23 !s108 1781831450.000000
+Z24 !s90 -reportprogress|300|-2008|-work|work|divisor_frecuencia.vhd|
+Z25 !s107 divisor_frecuencia.vhd|
+!i113 0
+R12
+R13
+Artl
+R2
+R3
+R4
+DEx4 work 18 divisor_frecuencia 0 22 ^9z591K6mEH^86eXcDJ4C1
+l20
+L15
+V1:7VKZ[fNJd4^8dcH8IBX3
+!s100 C2_5N<9CnnTDli0eJ:Y940
+R7
+33
+R22
+!i10b 1
+R23
+R24
+R25
+!i113 0
+R12
+R13
+Emultiplexor_displays
+Z26 w1781814947
+R2
+R3
+R4
+R0
+Z27 8multiplexor_displays.vhd
+Z28 Fmultiplexor_displays.vhd
+l0
+L5
+VQl[:>MaU^zl?j=:nzEgRF1
+!s100 <JW6Y0X<92obfkR4VU74b2
+R7
+33
+R8
+!i10b 1
+R9
+Z29 !s90 -reportprogress|300|-2008|-work|work|multiplexor_displays.vhd|
+Z30 !s107 multiplexor_displays.vhd|
+!i113 0
+R12
+R13
+Artl
+R2
+R3
+R4
+DEx4 work 20 multiplexor_displays 0 22 Ql[:>MaU^zl?j=:nzEgRF1
+l22
+L19
+V]4=a_]XIe:S=Nk6boO@`F3
+!s100 l2KA?8_<[Tkc1ggAH087j1
+R7
+33
+R8
+!i10b 1
+R9
+R29
+R30
+!i113 0
+R12
+R13
+Eram_displays
+Z31 w1781815018
+R2
+R3
+R4
+R0
+Z32 8ram_displays.vhd
+Z33 Fram_displays.vhd
+l0
+L5
+V[o]]zcaeCRUfV@zaNe_7d2
+!s100 CECNW?GnNfd7gTPo[AOV00
+R7
+33
+R8
+!i10b 1
+R9
+Z34 !s90 -reportprogress|300|-2008|-work|work|ram_displays.vhd|
+Z35 !s107 ram_displays.vhd|
+!i113 0
+R12
+R13
+Artl
+R2
+R3
+R4
+DEx4 work 12 ram_displays 0 22 [o]]zcaeCRUfV@zaNe_7d2
+l24
+L18
+VJmCgR`Sl<zlM_6gaiU9RU2
+!s100 6gU>EWOL:h8c]E`;QTzOe2
+R7
+33
+R8
+!i10b 1
+R9
+R34
+R35
+!i113 0
+R12
+R13
+Esistema_displays
+Z36 w1781829265
+R3
+R4
+R0
+Z37 8sistema_displays.vhd
+Z38 Fsistema_displays.vhd
+l0
+L29
+V<ckVB72?84@EaE:eZ8j:E0
+!s100 ab6HfVb^16a[`5Q;Dn;G32
+R7
+33
+R8
+!i10b 1
+R9
+Z39 !s90 -reportprogress|300|-2008|-work|work|sistema_displays.vhd|
+Z40 !s107 sistema_displays.vhd|
+!i113 0
+R12
+R13
+Aestructural
+R3
+R4
+DEx4 work 16 sistema_displays 0 22 <ckVB72?84@EaE:eZ8j:E0
+l114
+L45
+V<IZz1030meUM;@;Mc[<ZP0
+!s100 KR5AD1Co;KdK9oiP7YbmY0
+R7
+33
+R8
+!i10b 1
+R9
+R39
+R40
+!i113 0
+R12
+R13
+Etb_sistema_displays
+Z41 w1781831383
+R2
+R3
+R4
+R0
+Z42 8tb_sistema_displays.vhd
+Z43 Ftb_sistema_displays.vhd
+l0
+L18
+V><JDU3S1jE?W[LXGhIbH20
+!s100 k4[W2cIYElcG_Pgc:UeO<2
+R7
+33
+R8
+!i10b 1
+R9
+Z44 !s90 -reportprogress|300|-2008|-work|work|tb_sistema_displays.vhd|
+Z45 !s107 tb_sistema_displays.vhd|
+!i113 0
+R12
+R13
+Asimulacion
+R2
+R3
+R4
+DEx4 work 19 tb_sistema_displays 0 22 ><JDU3S1jE?W[LXGhIbH20
+l45
+L21
+VoghASfKg4DUkGI^[I5c8U2
+!s100 _Od0U0WMPI<Sg>0dFgOl`1
+R7
+33
+R8
+!i10b 1
+R9
+R44
+R45
+!i113 0
+R12
+R13
